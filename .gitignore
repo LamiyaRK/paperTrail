@@ -1,8 +1,18 @@
+# virtual environments
 .venv/
 venv/
+env/
+
+# python cache
 __pycache__/
 *.pyc
+
+# downloaded at setup / build time (see download_data.sh and Dockerfile)
 tessdata/
 tessdata_best/
 data/
-results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
